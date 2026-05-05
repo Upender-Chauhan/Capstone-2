@@ -517,8 +517,6 @@ Perfect for learning React best practices!
 
 <div align="center">
 
-**Made with ❤️ by Apurvam Arya**
-
 [⬆ back to top](#-airlens--real-time-air-quality-dashboard)
 
 </div>
